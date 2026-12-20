@@ -1,16 +1,12 @@
-
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:0f172a&height=190&section=header&text=Kushal%20Pureti&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=C%2B%2B%20%7C%20Problem%20Solving%20%7C%20Software%20Development&descAlignY=60&descSize=16" width="100%" />
 
   <p>
-    <a href="https://github.com/PuretiKushal">
-      <img src="https://komarev.com/ghpvc/?username=PuretiKushal&style=flat-square&color=6366f1" />
-    </a>
     <a href="https://www.linkedin.com/in/pureti-kushal">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" />
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-312e81?style=flat-square&logo=linkedin&logoColor=white" />
     </a>
     <a href="mailto:puretikushal7@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+      <img src="https://img.shields.io/badge/Email-Contact-0f172a?style=flat-square&logo=gmail&logoColor=white" />
     </a>
   </p>
 </div>
@@ -35,73 +31,50 @@ I enjoy the process of taking an idea, figuring out how it should work, and buil
 
 ## Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### [TraceIt](https://github.com/PuretiKushal/traceit-final)
 
 A sports content protection platform that uses perceptual hashing and automated Reddit monitoring to identify potentially unauthorized media usage.
 
 **5th Place — SusHacks 2026**
 
-<a href="https://traceit-protect-your-content-create-and-test.vercel.app/">Live Demo ↗</a>
+[Live Demo](https://traceit-protect-your-content-create-and-test.vercel.app/) · [Backend API](https://traceit-backend.onrender.com) · [API Docs](https://traceit-backend.onrender.com/docs)
 
-</td>
-<td width="50%" valign="top">
+---
 
 ### [SmartHire](https://github.com/PuretiKushal/SmartHire)
 
 An AI-assisted recruitment platform for resume analysis, candidate evaluation, skill-gap identification and candidate ranking.
 
-<a href="https://smarthire-platform.vercel.app/">Live Demo ↗</a>
+[Live Demo](https://smarthire-platform.vercel.app/)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+---
 
 ### [LoadBalance](https://github.com/PuretiKushal/LoadBalance)
 
 A faculty workload management and timetable optimization platform built around constraint-based scheduling.
 
-<a href="https://loadbalance-amber.vercel.app/">Live App ↗</a>
+[Live App](https://loadbalance-amber.vercel.app/) · [Interactive Demo](https://loadbalance-amber.vercel.app/demo)
 
-</td>
-<td width="50%" valign="top">
+---
 
 ### [VAARADHI](https://github.com/PuretiKushal/VAARADHI)
 
 A government scheme discovery platform featuring eligibility checks, Aadhaar assistance, office location and a scheme-related chat assistant.
 
-<a href="https://vaaradhi-project.vercel.app/">Live Demo ↗</a>
+[Live Demo](https://vaaradhi-project.vercel.app/)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+---
 
 ### [MedGuard](https://github.com/PuretiKushal/MedGuard)
 
 A medicine inventory and availability platform with tools for stock management and medicine discovery.
 
-<a href="https://med-guard-platform.vercel.app/">Live Demo ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-### What I'm working towards
-
-Getting stronger at problem-solving, writing better code, and building software that's useful beyond a demo.
-
-</td>
-</tr>
-</table>
+[Live Demo](https://med-guard-platform.vercel.app/) · [Backend API](https://medguard-backend-43jo.onrender.com) · [API Docs](https://medguard-backend-43jo.onrender.com/docs)
 
 ## Achievements & Activities
 
 - **5th Place — SusHacks 2026**, among 100+ participating teams, with TraceIt.
-- **CodeChef — 2★**
+- **CodeChef — 2★** (best rank: 532).
 - **Editor — Microsoft Learn Student Community, VIIT** (2025–present).
 
 ## Coding Profiles
@@ -113,8 +86,7 @@ Getting stronger at problem-solving, writing better code, and building software 
 </div>
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=PuretiKushal&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PuretiKushal&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://leetcard.jacoblin.cool/Kushal_2007?theme=dark&font=Fira%20Code&ext=heatmap&bg=0f172a&border=312e81" width="430" alt="LeetCode Stats" />
 </div>
 
 <div align="center">
