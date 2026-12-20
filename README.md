@@ -1,59 +1,122 @@
-# Kushal Pureti
 
-Computer Science and Artificial Intelligence undergraduate at Vignan's Institute of Information Technology (2024–2028).
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:0f172a&height=190&section=header&text=Kushal%20Pureti&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=C%2B%2B%20%7C%20Problem%20Solving%20%7C%20Software%20Development&descAlignY=60&descSize=16" width="100%" />
 
-I primarily work with C++ and enjoy problem-solving through data structures and algorithms. I also build web applications and have worked on projects involving AI-assisted features, backend services, and practical software solutions.
+  <p>
+    <a href="https://github.com/PuretiKushal">
+      <img src="https://komarev.com/ghpvc/?username=PuretiKushal&style=flat-square&color=6366f1" />
+    </a>
+    <a href="https://www.linkedin.com/in/pureti-kushal">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" />
+    </a>
+    <a href="mailto:puretikushal7@gmail.com">
+      <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+    </a>
+  </p>
+</div>
 
-I'm interested in software engineering, building useful products, and getting better through hands-on work.
+## A little about me
 
-## Technical Skills
+I'm a CSE (AI) undergraduate at **Vignan's Institute of Information Technology**, graduating in 2028.
 
-- **Programming:** C++, C, Python
-- **Web Development:** HTML, CSS, JavaScript, React
-- **Tools:** Git, GitHub, VS Code
+I spend most of my coding time with **C++ and problem-solving**, while also exploring web development and building applications with real use cases.
 
-## Selected Projects
+I enjoy the process of taking an idea, figuring out how it should work, and building it with a team.
+
+- Currently strengthening my DSA and software engineering fundamentals.
+- Interested in building useful products and solving practical problems.
+- Editor at Microsoft Learn Student Community, VIIT.
+
+## Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,c,python,html,css,js,react,git,github,vscode&theme=dark" />
+</div>
+
+## Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### [TraceIt](https://github.com/PuretiKushal/traceit-final)
-A sports content protection platform that uses perceptual hashing (pHash) and automated Reddit monitoring to identify potentially unauthorized use of digital media.
 
-**5th Place — SusHacks 2026 (100+ participating teams).**
+A sports content protection platform that uses perceptual hashing and automated Reddit monitoring to identify potentially unauthorized media usage.
 
-[Live Demo](https://traceit-protect-your-content-create-and-test.vercel.app/)
+**5th Place — SusHacks 2026**
 
-### [LoadBalance](https://github.com/PuretiKushal/LoadBalance)
-A faculty workload management and timetable optimization platform. Uses constraint-based scheduling to help academic departments manage faculty assignments and schedules.
+<a href="https://traceit-protect-your-content-create-and-test.vercel.app/">Live Demo ↗</a>
 
-[Live App](https://loadbalance-amber.vercel.app/)
+</td>
+<td width="50%" valign="top">
 
 ### [SmartHire](https://github.com/PuretiKushal/SmartHire)
-An AI-assisted recruitment platform for resume analysis, candidate evaluation, skill-gap identification, and candidate ranking.
 
-[Live Demo](https://smarthire-platform.vercel.app/)
+An AI-assisted recruitment platform for resume analysis, candidate evaluation, skill-gap identification and candidate ranking.
+
+<a href="https://smarthire-platform.vercel.app/">Live Demo ↗</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [LoadBalance](https://github.com/PuretiKushal/LoadBalance)
+
+A faculty workload management and timetable optimization platform built around constraint-based scheduling.
+
+<a href="https://loadbalance-amber.vercel.app/">Live App ↗</a>
+
+</td>
+<td width="50%" valign="top">
 
 ### [VAARADHI](https://github.com/PuretiKushal/VAARADHI)
-A government scheme discovery platform with eligibility checking, Aadhaar assistance, an office locator, and a scheme-related chat assistant.
 
-[Live Demo](https://vaaradhi-project.vercel.app/)
+A government scheme discovery platform featuring eligibility checks, Aadhaar assistance, office location and a scheme-related chat assistant.
+
+<a href="https://vaaradhi-project.vercel.app/">Live Demo ↗</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### [MedGuard](https://github.com/PuretiKushal/MedGuard)
-A medicine inventory and availability platform designed to help healthcare facilities manage stock and make recorded medicine availability easier to find.
 
-[Live Demo](https://med-guard-platform.vercel.app/)
+A medicine inventory and availability platform with tools for stock management and medicine discovery.
 
-## Activities
+<a href="https://med-guard-platform.vercel.app/">Live Demo ↗</a>
 
-- Editor at Microsoft Learn Student Community (MLSC), VIIT — since 2025.
-- CodeChef — 2-star rating.
-- Regular practice on LeetCode and competitive programming platforms.
+</td>
+<td width="50%" valign="top">
+
+### What I'm working towards
+
+Getting stronger at problem-solving, writing better code, and building software that's useful beyond a demo.
+
+</td>
+</tr>
+</table>
+
+## Achievements & Activities
+
+- **5th Place — SusHacks 2026**, among 100+ participating teams, with TraceIt.
+- **CodeChef — 2★**
+- **Editor — Microsoft Learn Student Community, VIIT** (2025–present).
 
 ## Coding Profiles
 
-- [LeetCode](https://leetcode.com/u/Kushal_2007/)
-- [CodeChef](https://www.codechef.com/users/kushal_2007)
+<div align="center">
+  <a href="https://leetcode.com/u/Kushal_2007/">LeetCode</a> &nbsp; • &nbsp;
+  <a href="https://www.codechef.com/users/kushal_2007">CodeChef</a> &nbsp; • &nbsp;
+  <a href="https://github.com/PuretiKushal">GitHub</a>
+</div>
 
-## Contact
+<div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=PuretiKushal&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PuretiKushal&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
 
-- [LinkedIn](https://www.linkedin.com/in/pureti-kushal)
-- [GitHub](https://github.com/PuretiKushal)
-- [Email](mailto:puretikushal7@gmail.com)
+<div align="center">
+  <sub>Always learning. Always building.</sub>
+</div>
