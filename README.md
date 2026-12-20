@@ -90,14 +90,5 @@ A medicine inventory and availability platform with tools for stock management a
 </div>
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=PuretiKushal&show_icons=true&hide_border=true&rank_icon=github&bg_color=0f172a&title_color=a5b4fc&text_color=cbd5e1&icon_color=818cf8&border_color=312e81" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PuretiKushal&layout=compact&hide_border=true&bg_color=0f172a&title_color=a5b4fc&text_color=cbd5e1&border_color=312e81" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=PuretiKushal&background=0f172a&ring=818cf8&fire=a5b4fc&currStreakLabel=a5b4fc&sideLabels=cbd5e1&dates=94a3b8&border=312e81" />
-</div>
-
-<div align="center">
   <sub>Always learning. Always building.</sub>
 </div>
